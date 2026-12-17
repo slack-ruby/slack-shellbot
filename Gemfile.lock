@@ -99,7 +99,7 @@ GEM
     fiber-storage (1.0.1)
     foreman (0.90.0)
       thor (~> 1.4)
-    grape (4.2.0)
+    grape (4.2.1)
       activesupport (>= 8.0)
       dry-configurable (>= 1.0)
       dry-types (>= 1.1)
