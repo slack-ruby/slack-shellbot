@@ -1,5 +1,6 @@
 ### Changelog
 
+* 2026/12/26: [#99](https://github.com/slack-ruby/slack-shellbot/pull/99): Update dependencies to their latest minor versions and webmock to 6.0.0 - [@dblock](https://github.com/dblock).
 * 2026/11/20: [#94](https://github.com/slack-ruby/slack-shellbot/pull/94): Update rack to 3.2.9 - [@dblock](https://github.com/dblock).
 * 2026/11/20: [#93](https://github.com/slack-ruby/slack-shellbot/pull/93): Upgrade to Ruby 4.0.10 and update dependencies to their latest minor versions - [@dblock](https://github.com/dblock).
 * 2026/10/25: [#88](https://github.com/slack-ruby/slack-shellbot/pull/88): Upgrade slack-ruby-bot-server to 2.3.0 and rack-server-pages to 0.3.0, version website assets by content, and configure template revalidation centrally to prevent stale browser assets after deployments - [@dblock](https://github.com/dblock), [@Copilot](https://github.com/apps/copilot-swe-agent).
